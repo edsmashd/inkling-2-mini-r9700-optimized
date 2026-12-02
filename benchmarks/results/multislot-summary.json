@@ -1,0 +1,99 @@
+[
+  {
+    "name": "ms_01_aligned_q4_np4_kvu_q8kv_256k",
+    "cfg": {
+      "variant": "aligned-q4",
+      "parallel": 4,
+      "context": 262144,
+      "cache_k": "q8_0",
+      "cache_v": "q8_0",
+      "cache_ram": 2048,
+      "ctx_checkpoints": 4
+    },
+    "boot_s": 258.44,
+    "solo_code_tps": 140.92,
+    "solo_prose_tps": 80.98,
+    "c4_t1_ok": true,
+    "c4_t1_agg_tps": 28.14,
+    "c4_t2_ok": true,
+    "c4_t2_cached": [
+      3466,
+      3482,
+      3470,
+      3472
+    ],
+    "c4_t2_agg_tps": 18.25,
+    "c4_t2_mean_tps": 14.21,
+    "c6": null,
+    "peak_vram_ded_gib": 27.61,
+    "peak_vram_shr_gib": 1.96
+  },
+  {
+    "name": "ms_02_aligned_q4_np6_kvu_q8kv_256k",
+    "cfg": {
+      "variant": "aligned-q4",
+      "parallel": 6,
+      "context": 262144,
+      "cache_k": "q8_0",
+      "cache_v": "q8_0",
+      "cache_ram": 2048,
+      "ctx_checkpoints": 4
+    },
+    "boot_s": 60.56,
+    "solo_code_tps": 139.76,
+    "solo_prose_tps": 81.3,
+    "c4_t1_ok": true,
+    "c4_t1_agg_tps": 29.04,
+    "c4_t2_ok": true,
+    "c4_t2_cached": [
+      3466,
+      3482,
+      3470,
+      3472
+    ],
+    "c4_t2_agg_tps": 21.98,
+    "c4_t2_mean_tps": 16.25,
+    "c6": {
+      "ok": true,
+      "wall_s": 17.94,
+      "agg_tps": 46.82,
+      "mean_tps": 20.46
+    },
+    "peak_vram_ded_gib": 27.78,
+    "peak_vram_shr_gib": 2.15
+  },
+  {
+    "name": "ms_03_unc_adq4_np6_kvu_q8kv_256k",
+    "cfg": {
+      "variant": "uncensored",
+      "parallel": 6,
+      "context": 262144,
+      "cache_k": "q8_0",
+      "cache_v": "q8_0",
+      "cache_ram": 2048,
+      "ctx_checkpoints": 4
+    },
+    "boot_s": 227.17,
+    "solo_code_tps": 124.19,
+    "solo_prose_tps": 58.33,
+    "c4_t1_ok": true,
+    "c4_t1_agg_tps": 31.79,
+    "c4_t2_ok": true,
+    "c4_t2_cached": [
+      3466,
+      3482,
+      3470,
+      3472
+    ],
+    "c4_t2_agg_tps": 23.79,
+    "c4_t2_mean_tps": 38.56,
+    "c6": {
+      "ok": true,
+      "wall_s": 16.84,
+      "agg_tps": 49.88,
+      "mean_tps": 21.24
+    },
+    "peak_vram_ded_gib": 26.68,
+    "peak_vram_shr_gib": 2.15
+  }
+]

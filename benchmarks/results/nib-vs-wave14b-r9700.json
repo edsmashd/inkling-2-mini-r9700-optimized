@@ -1,0 +1,426 @@
+{
+  "serve_stock": {
+    "label": "stock",
+    "health": {
+      "status": "ok",
+      "version": "0.3.0-win",
+      "gpu_name": "AMD Radeon AI PRO R9700",
+      "gpu_arch": "gfx1201",
+      "gpu_family": "RDNA4",
+      "gpu_mps": 32,
+      "model": "inkling-2-mini",
+      "max_ctx": 262848,
+      "request_max_ctx": 262848,
+      "strict_slot_ctx": false,
+      "max_slots": 8,
+      "slot_ctx": 32768,
+      "used_segments": 0,
+      "slot_spans": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cur_pos": 0,
+      "kv_type": "q8_0",
+      "sparse_pages": 224,
+      "mtp": true,
+      "draft_ctx": 8192,
+      "spec_threshold": 0.8,
+      "default_temperature": 1,
+      "default_top_p": 1,
+      "default_top_k": 0,
+      "default_min_p": 0,
+      "vision": false,
+      "vram_gib": 22.7197,
+      "llm_vram_gib": 22.0387,
+      "mtp_vram_gib": 0.680941,
+      "vision_vram_gib": 0,
+      "device_free_vram_gib": 8.48743,
+      "device_total_vram_gib": 31.8594,
+      "cpu_embd": false,
+      "cpu_embd_host_mib": 0,
+      "vision_workspace_mib": 0,
+      "vision_workspace_peak_mib": 0,
+      "uptime_s": 0,
+      "busy": false,
+      "active_requests": 0,
+      "queued_requests": 0,
+      "in_flight": [],
+      "total_requests": 0,
+      "total_prompt_tokens": 0,
+      "total_completion_tokens": 0
+    },
+    "temps": {
+      "0.6": {
+        "dsh_med": 96.3,
+        "code_med": 112.37,
+        "prose_med": 95.09,
+        "peak": 145.71,
+        "ok_all": true,
+        "rows": [
+          {
+            "dsh_tps": 145.71,
+            "srv_tps": 145.54,
+            "ratio": 1.001,
+            "ttft_ms": 70.9,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 112.37,
+            "srv_tps": 112.31,
+            "ratio": 1.001,
+            "ttft_ms": 55.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 90.53,
+            "srv_tps": 90.42,
+            "ratio": 1.001,
+            "ttft_ms": 68.9,
+            "tokens": 108,
+            "sse_events": 108,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 97.51,
+            "srv_tps": 97.45,
+            "ratio": 1.001,
+            "ttft_ms": 75.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 91.47,
+            "srv_tps": 91.42,
+            "ratio": 1.001,
+            "ttft_ms": 56.4,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 95.09,
+            "srv_tps": 95.04,
+            "ratio": 1.001,
+            "ttft_ms": 70.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          }
+        ]
+      },
+      "0.0": {
+        "dsh_med": 105.3,
+        "code_med": 126.16,
+        "prose_med": 99.55,
+        "peak": 160.53,
+        "ok_all": true,
+        "rows": [
+          {
+            "dsh_tps": 160.53,
+            "srv_tps": 160.52,
+            "ratio": 1.0,
+            "ttft_ms": 81.8,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 110.44,
+            "srv_tps": 110.44,
+            "ratio": 1.0,
+            "ttft_ms": 54.4,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 126.16,
+            "srv_tps": 126.15,
+            "ratio": 1.0,
+            "ttft_ms": 55.3,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 100.16,
+            "srv_tps": 100.16,
+            "ratio": 1.0,
+            "ttft_ms": 79.8,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 98.84,
+            "srv_tps": 98.84,
+            "ratio": 1.0,
+            "ttft_ms": 55.3,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 99.55,
+            "srv_tps": 99.54,
+            "ratio": 1.0,
+            "ttft_ms": 81.7,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          }
+        ]
+      }
+    },
+    "swarm_8": {
+      "ok": "8/8",
+      "total_tok": 716,
+      "wall_s": 3.85,
+      "agg_tps": 186.2
+    }
+  },
+  "serve_r43_cached": {
+    "label": "r43_cached",
+    "health": {
+      "status": "ok",
+      "version": "0.3.0-win",
+      "gpu_name": "AMD Radeon AI PRO R9700",
+      "gpu_arch": "gfx1201",
+      "gpu_family": "RDNA4",
+      "gpu_mps": 32,
+      "model": "inkling-2-mini",
+      "max_ctx": 262848,
+      "request_max_ctx": 262848,
+      "strict_slot_ctx": false,
+      "max_slots": 8,
+      "slot_ctx": 32768,
+      "used_segments": 0,
+      "slot_spans": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cur_pos": 0,
+      "kv_type": "q8_0",
+      "sparse_pages": 224,
+      "mtp": true,
+      "draft_ctx": 8192,
+      "spec_threshold": 0.8,
+      "default_temperature": 1,
+      "default_top_p": 1,
+      "default_top_k": 0,
+      "default_min_p": 0,
+      "vision": false,
+      "vram_gib": 22.7197,
+      "llm_vram_gib": 22.0387,
+      "mtp_vram_gib": 0.680941,
+      "vision_vram_gib": 0,
+      "device_free_vram_gib": 8.48743,
+      "device_total_vram_gib": 31.8594,
+      "cpu_embd": false,
+      "cpu_embd_host_mib": 0,
+      "vision_workspace_mib": 0,
+      "vision_workspace_peak_mib": 0,
+      "uptime_s": 0,
+      "busy": false,
+      "active_requests": 0,
+      "queued_requests": 0,
+      "in_flight": [],
+      "total_requests": 0,
+      "total_prompt_tokens": 0,
+      "total_completion_tokens": 0
+    },
+    "temps": {
+      "0.6": {
+        "dsh_med": 107.45,
+        "code_med": 139.77,
+        "prose_med": 105.59,
+        "peak": 169.25,
+        "ok_all": true,
+        "rows": [
+          {
+            "dsh_tps": 169.25,
+            "srv_tps": 169.08,
+            "ratio": 1.001,
+            "ttft_ms": 79.5,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 108.85,
+            "srv_tps": 108.78,
+            "ratio": 1.001,
+            "ttft_ms": 80.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 139.77,
+            "srv_tps": 139.63,
+            "ratio": 1.001,
+            "ttft_ms": 57.5,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 105.59,
+            "srv_tps": 105.52,
+            "ratio": 1.001,
+            "ttft_ms": 57.9,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 103.57,
+            "srv_tps": 103.5,
+            "ratio": 1.001,
+            "ttft_ms": 85.2,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 106.06,
+            "srv_tps": 105.98,
+            "ratio": 1.001,
+            "ttft_ms": 80.6,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          }
+        ]
+      },
+      "0.0": {
+        "dsh_med": 114.72,
+        "code_med": 137.54,
+        "prose_med": 107.9,
+        "peak": 176.94,
+        "ok_all": true,
+        "rows": [
+          {
+            "dsh_tps": 176.94,
+            "srv_tps": 176.94,
+            "ratio": 1.0,
+            "ttft_ms": 82.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 120.71,
+            "srv_tps": 120.71,
+            "ratio": 1.0,
+            "ttft_ms": 76.4,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 137.54,
+            "srv_tps": 137.52,
+            "ratio": 1.0,
+            "ttft_ms": 71.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "code"
+          },
+          {
+            "dsh_tps": 108.74,
+            "srv_tps": 108.75,
+            "ratio": 1.0,
+            "ttft_ms": 85.7,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 106.79,
+            "srv_tps": 106.79,
+            "ratio": 1.0,
+            "ttft_ms": 56.8,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          },
+          {
+            "dsh_tps": 107.9,
+            "srv_tps": 107.9,
+            "ratio": 1.0,
+            "ttft_ms": 65.1,
+            "tokens": 256,
+            "sse_events": 257,
+            "accept": null,
+            "ok": true,
+            "cat": "prose"
+          }
+        ]
+      }
+    }
+  }
+}

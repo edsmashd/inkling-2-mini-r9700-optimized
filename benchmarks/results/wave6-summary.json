@@ -1,0 +1,758 @@
+[
+  {
+    "name": "w6_q4km_mmid4_pmin0",
+    "startup_s": 53.2,
+    "median_tps": 59.95,
+    "mean_tps": 66.28,
+    "code_median_tps": 73.01,
+    "prose_median_tps": 55.33,
+    "peak_tps": 96.08,
+    "min_tps": 53.36,
+    "accept_median": 0.245,
+    "vram_gib": 22.31,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 96.08,
+        "comp": 256,
+        "accept": 0.488,
+        "ttft_ms": 473.0,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 63.35,
+        "comp": 256,
+        "accept": 0.273,
+        "ttft_ms": 464.0,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 73.01,
+        "comp": 256,
+        "accept": 0.325,
+        "ttft_ms": 470.4,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 53.36,
+        "comp": 256,
+        "accept": 0.202,
+        "ttft_ms": 471.1,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 56.54,
+        "comp": 256,
+        "accept": 0.21,
+        "ttft_ms": 474.7,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 55.33,
+        "comp": 256,
+        "accept": 0.217,
+        "ttft_ms": 458.3,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_q4km_mmid8_pmin0",
+    "startup_s": 46.02,
+    "median_tps": 63.14,
+    "mean_tps": 65.92,
+    "code_median_tps": 71.26,
+    "prose_median_tps": 55.67,
+    "peak_tps": 86.99,
+    "min_tps": 55.33,
+    "accept_median": 0.263,
+    "vram_gib": 22.31,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 86.99,
+        "comp": 256,
+        "accept": 0.433,
+        "ttft_ms": 405.8,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 70.0,
+        "comp": 256,
+        "accept": 0.308,
+        "ttft_ms": 418.2,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 71.26,
+        "comp": 256,
+        "accept": 0.309,
+        "ttft_ms": 440.8,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 55.33,
+        "comp": 256,
+        "accept": 0.206,
+        "ttft_ms": 431.6,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 55.67,
+        "comp": 256,
+        "accept": 0.21,
+        "ttft_ms": 422.0,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 56.29,
+        "comp": 256,
+        "accept": 0.217,
+        "ttft_ms": 413.1,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_aligned_q4ks_mmid8",
+    "startup_s": 48.37,
+    "median_tps": 63.22,
+    "mean_tps": 66.47,
+    "code_median_tps": 70.2,
+    "prose_median_tps": 55.47,
+    "peak_tps": 95.25,
+    "min_tps": 51.44,
+    "accept_median": 0.254,
+    "vram_gib": 21.0,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 95.25,
+        "comp": 256,
+        "accept": 0.469,
+        "ttft_ms": 399.2,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 68.86,
+        "comp": 256,
+        "accept": 0.289,
+        "ttft_ms": 435.5,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 70.2,
+        "comp": 256,
+        "accept": 0.324,
+        "ttft_ms": 444.2,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 51.44,
+        "comp": 256,
+        "accept": 0.193,
+        "ttft_ms": 440.3,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 57.57,
+        "comp": 256,
+        "accept": 0.214,
+        "ttft_ms": 465.3,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 55.47,
+        "comp": 256,
+        "accept": 0.219,
+        "ttft_ms": 444.0,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_aligned_q4_0_mmid8",
+    "startup_s": 44.92,
+    "median_tps": 69.92,
+    "mean_tps": 72.38,
+    "code_median_tps": 83.54,
+    "prose_median_tps": 62.05,
+    "peak_tps": 93.78,
+    "min_tps": 55.08,
+    "accept_median": 0.28,
+    "vram_gib": 19.93,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 93.78,
+        "comp": 256,
+        "accept": 0.466,
+        "ttft_ms": 415.5,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 71.52,
+        "comp": 256,
+        "accept": 0.284,
+        "ttft_ms": 450.9,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 83.54,
+        "comp": 256,
+        "accept": 0.351,
+        "ttft_ms": 463.3,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 55.08,
+        "comp": 256,
+        "accept": 0.186,
+        "ttft_ms": 474.3,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 68.32,
+        "comp": 256,
+        "accept": 0.276,
+        "ttft_ms": 450.3,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 62.05,
+        "comp": 256,
+        "accept": 0.211,
+        "ttft_ms": 500.3,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_aligned_iq4xs_mmid8",
+    "startup_s": 43.01,
+    "median_tps": 75.3,
+    "mean_tps": 75.88,
+    "code_median_tps": 83.77,
+    "prose_median_tps": 72.65,
+    "peak_tps": 90.39,
+    "min_tps": 64.95,
+    "accept_median": 0.304,
+    "vram_gib": 19.79,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 83.77,
+        "comp": 256,
+        "accept": 0.353,
+        "ttft_ms": 401.9,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 64.95,
+        "comp": 256,
+        "accept": 0.239,
+        "ttft_ms": 423.4,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 90.39,
+        "comp": 256,
+        "accept": 0.385,
+        "ttft_ms": 435.8,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 72.65,
+        "comp": 256,
+        "accept": 0.285,
+        "ttft_ms": 437.3,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 77.95,
+        "comp": 256,
+        "accept": 0.324,
+        "ttft_ms": 416.5,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 65.59,
+        "comp": 256,
+        "accept": 0.236,
+        "ttft_ms": 436.2,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_aligned_iq4nl_mmid8",
+    "startup_s": 44.04,
+    "median_tps": 64.03,
+    "mean_tps": 69.5,
+    "code_median_tps": 69.36,
+    "prose_median_tps": 61.08,
+    "peak_tps": 100.14,
+    "min_tps": 58.39,
+    "accept_median": 0.233,
+    "vram_gib": 20.28,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 100.14,
+        "comp": 256,
+        "accept": 0.5,
+        "ttft_ms": 404.0,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 63.89,
+        "comp": 256,
+        "accept": 0.232,
+        "ttft_ms": 434.8,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 69.36,
+        "comp": 256,
+        "accept": 0.272,
+        "ttft_ms": 481.2,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 61.08,
+        "comp": 256,
+        "accept": 0.224,
+        "ttft_ms": 450.1,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 58.39,
+        "comp": 256,
+        "accept": 0.203,
+        "ttft_ms": 441.0,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 64.17,
+        "comp": 256,
+        "accept": 0.233,
+        "ttft_ms": 456.9,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_unc_adq4k_mmid8",
+    "startup_s": 48.94,
+    "median_tps": 56.01,
+    "mean_tps": 60.25,
+    "code_median_tps": 66.39,
+    "prose_median_tps": 53.76,
+    "peak_tps": 78.08,
+    "min_tps": 51.27,
+    "accept_median": 0.234,
+    "vram_gib": 21.21,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 78.08,
+        "comp": 256,
+        "accept": 0.39,
+        "ttft_ms": 410.6,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 66.39,
+        "comp": 256,
+        "accept": 0.291,
+        "ttft_ms": 438.2,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 57.13,
+        "comp": 256,
+        "accept": 0.249,
+        "ttft_ms": 445.6,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 54.89,
+        "comp": 256,
+        "accept": 0.219,
+        "ttft_ms": 452.6,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 51.27,
+        "comp": 256,
+        "accept": 0.202,
+        "ttft_ms": 437.8,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 53.76,
+        "comp": 256,
+        "accept": 0.215,
+        "ttft_ms": 444.2,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_best_pmin15",
+    "startup_s": 42.89,
+    "median_tps": 76.34,
+    "mean_tps": 74.82,
+    "code_median_tps": 76.98,
+    "prose_median_tps": 68.77,
+    "peak_tps": 86.87,
+    "min_tps": 63.61,
+    "accept_median": 0.304,
+    "vram_gib": 19.79,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 86.87,
+        "comp": 256,
+        "accept": 0.384,
+        "ttft_ms": 392.7,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 75.93,
+        "comp": 256,
+        "accept": 0.302,
+        "ttft_ms": 436.1,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 76.98,
+        "comp": 256,
+        "accept": 0.314,
+        "ttft_ms": 477.5,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 76.75,
+        "comp": 256,
+        "accept": 0.307,
+        "ttft_ms": 432.2,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 63.61,
+        "comp": 256,
+        "accept": 0.234,
+        "ttft_ms": 443.7,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 68.77,
+        "comp": 256,
+        "accept": 0.26,
+        "ttft_ms": 430.8,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_best_pmin25",
+    "startup_s": 38.95,
+    "median_tps": 59.91,
+    "mean_tps": 63.52,
+    "code_median_tps": 72.47,
+    "prose_median_tps": 57.33,
+    "peak_tps": 80.27,
+    "min_tps": 51.21,
+    "accept_median": 0.304,
+    "vram_gib": 19.79,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 80.27,
+        "comp": 256,
+        "accept": 0.38,
+        "ttft_ms": 441.1,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 58.41,
+        "comp": 256,
+        "accept": 0.295,
+        "ttft_ms": 482.5,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 72.47,
+        "comp": 256,
+        "accept": 0.357,
+        "ttft_ms": 473.0,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 57.33,
+        "comp": 256,
+        "accept": 0.314,
+        "ttft_ms": 516.5,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 51.21,
+        "comp": 256,
+        "accept": 0.268,
+        "ttft_ms": 457.0,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 61.42,
+        "comp": 256,
+        "accept": 0.279,
+        "ttft_ms": 507.9,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_best_pmin35",
+    "startup_s": 39.42,
+    "median_tps": 48.17,
+    "mean_tps": 51.55,
+    "code_median_tps": 57.54,
+    "prose_median_tps": 47.05,
+    "peak_tps": 63.88,
+    "min_tps": 44.46,
+    "accept_median": 0.398,
+    "vram_gib": 19.79,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 63.88,
+        "comp": 256,
+        "accept": 0.516,
+        "ttft_ms": 388.8,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 47.97,
+        "comp": 256,
+        "accept": 0.322,
+        "ttft_ms": 451.9,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 57.54,
+        "comp": 256,
+        "accept": 0.417,
+        "ttft_ms": 477.4,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 47.05,
+        "comp": 256,
+        "accept": 0.383,
+        "ttft_ms": 437.5,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 44.46,
+        "comp": 256,
+        "accept": 0.413,
+        "ttft_ms": 437.8,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 48.37,
+        "comp": 256,
+        "accept": 0.368,
+        "ttft_ms": 449.9,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_best_dflash_q4",
+    "startup_s": 37.98,
+    "median_tps": 61.98,
+    "mean_tps": 64.97,
+    "code_median_tps": 66.46,
+    "prose_median_tps": 57.89,
+    "peak_tps": 84.81,
+    "min_tps": 56.68,
+    "accept_median": 0.229,
+    "vram_gib": 19.57,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 84.81,
+        "comp": 256,
+        "accept": 0.355,
+        "ttft_ms": 420.4,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 59.77,
+        "comp": 256,
+        "accept": 0.229,
+        "ttft_ms": 430.2,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 66.46,
+        "comp": 256,
+        "accept": 0.243,
+        "ttft_ms": 434.0,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 57.89,
+        "comp": 256,
+        "accept": 0.196,
+        "ttft_ms": 442.7,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 56.68,
+        "comp": 256,
+        "accept": 0.185,
+        "ttft_ms": 464.8,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 64.18,
+        "comp": 256,
+        "accept": 0.228,
+        "ttft_ms": 437.8,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "name": "w6_best_dflash_bf16",
+    "startup_s": 40.85,
+    "median_tps": 73.9,
+    "mean_tps": 74.16,
+    "code_median_tps": 75.6,
+    "prose_median_tps": 68.33,
+    "peak_tps": 88.5,
+    "min_tps": 64.74,
+    "accept_median": 0.298,
+    "vram_gib": 20.3,
+    "sanity_ok": true,
+    "per_prompt": [
+      {
+        "kind": "code",
+        "tps": 88.5,
+        "comp": 256,
+        "accept": 0.384,
+        "ttft_ms": 418.1,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 73.11,
+        "comp": 256,
+        "accept": 0.297,
+        "ttft_ms": 443.2,
+        "ok": true
+      },
+      {
+        "kind": "code",
+        "tps": 75.6,
+        "comp": 256,
+        "accept": 0.3,
+        "ttft_ms": 447.9,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 74.68,
+        "comp": 256,
+        "accept": 0.301,
+        "ttft_ms": 452.1,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 64.74,
+        "comp": 256,
+        "accept": 0.246,
+        "ttft_ms": 465.8,
+        "ok": true
+      },
+      {
+        "kind": "prose",
+        "tps": 68.33,
+        "comp": 256,
+        "accept": 0.26,
+        "ttft_ms": 468.3,
+        "ok": true
+      }
+    ]
+  }
+]

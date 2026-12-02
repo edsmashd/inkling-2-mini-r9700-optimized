@@ -1,0 +1,99 @@
+{
+  "release": "Inkling 2 Mini AMD R9700 Optimized (Wave 14B)",
+  "architecture": "inkling2_loop (26.4B total params, 24 physical layers, blk.6..17 looped 3x = 48 effective passes)",
+  "target_hardware": {
+    "gpu": "AMD Radeon AI PRO R9700 (32 GiB VRAM, RDNA4 gfx1201, wave32, 64 MiB MALL)",
+    "measured_vram_bw_gb_s": 571.76,
+    "theoretical_full_iq4nl_step_floor_ms": 15.5
+  },
+  "models": {
+    "inkling-2-mini-q8-compact": {
+      "file": "Inkling-2-Mini-Aligned-IQ4_NL-fast.gguf",
+      "bpw": 4.71,
+      "kld_vs_q8": 0.0135,
+      "license": "Apache-2.0",
+      "context": 262144
+    },
+    "inkling-2-mini-uncensored": {
+      "file": "Inkling-2-Mini-Uncensored-IQ4_NL-fast.gguf",
+      "bpw": 4.68,
+      "license": "Apache-2.0",
+      "context": 262144
+    }
+  },
+  "drafter": {
+    "file": "Inkling-2-Mini-DSpark-Q4_K.gguf",
+    "arch": "dspark",
+    "draft_max": 5,
+    "draft_pmin": 0.55,
+    "lossless_rejection_sampling": true,
+    "shortlist": "2-tier Band-B (28K -> 60K + 4K, 0 VRAM)"
+  },
+  "profiles": {
+    "wave14b_q4rot_compact_256k": {
+      "description": "Default balanced production profile (q4rot global KV + f16 SWA KV, 22.53 GiB VRAM, 9.33 GiB free)",
+      "measured": {
+        "dsh_median_tps": 147.88,
+        "code_median_tps": 162.04,
+        "prose_median_tps": 135.63,
+        "peak_tps": 166.43,
+        "vram_used_gib": 22.53
+      },
+      "env": {
+        "IE_DXGI_ADAPTER": "0",
+        "IE_EMBED_HOST": "0",
+        "IE_INK_SLAB_COLOR": "1",
+        "IE_INKLING_Q8_REPACK_ALL": "1",
+        "IE_INK_R17_FLUTE_VER": "1",
+        "IE_INK_GLOB_KV": "q4rot",
+        "IE_KV_GROW": "1",
+        "IE_KV_VMM": "0",
+        "IE_DS_KV_GROW": "0",
+        "IE_DS_GLOB_WIN": "auto16k",
+        "IE_DS_SPLIT": "1",
+        "IE_DS_SHORTLIST": "1",
+        "IE_DS_ROPE_OTF": "0",
+        "IE_DS_FORESPARK": "1",
+        "IE_DS_FS_DVC": "1.60",
+        "IE_DS_FS_D0MIN": "1.75",
+        "IE_DS_TREE": "3",
+        "IE_DS_TREE_P2": "0.10",
+        "IE_INK_HEAD_256WG": "1",
+        "IE_SAM_HI_TEMP_ML": "9"
+      }
+    },
+    "wave14b_f16_lossless_256k": {
+      "description": "Lossless contiguous f16 256K KV profile (28.17 GiB VRAM, 15.92-16.54 ms/step)",
+      "measured": {
+        "uncensored_median_tps": 140.91,
+        "aligned_median_tps": 133.72,
+        "code_median_tps": 149.94,
+        "prose_median_tps": 129.65,
+        "peak_tps": 172.16,
+        "tool_call_tps": 224.6,
+        "step_ms": "15.92-16.54",
+        "vram_used_gib": 28.17
+      },
+      "env": {
+        "IE_DXGI_ADAPTER": "0",
+        "IE_EMBED_HOST": "0",
+        "IE_INK_SLAB_COLOR": "1",
+        "IE_INKLING_Q8_REPACK_ALL": "1",
+        "IE_INK_R17_FLUTE_VER": "1",
+        "IE_KV_GROW": "0",
+        "IE_DS_KV_GROW": "0",
+        "IE_DS_GLOB_WIN": "auto16k",
+        "IE_DS_SPLIT": "1",
+        "IE_DS_SHORTLIST": "1",
+        "IE_DS_ROPE_OTF": "0",
+        "IE_DS_FORESPARK": "1",
+        "IE_DS_FS_DVC": "1.60",
+        "IE_DS_FS_D0MIN": "1.75",
+        "IE_DS_TREE": "3",
+        "IE_DS_TREE_P2": "0.10",
+        "IE_INK_HEAD_256WG": "1",
+        "IE_SAM_HI_TEMP_ML": "9"
+      }
+    }
+  }
+}

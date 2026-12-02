@@ -1,0 +1,15 @@
+*.gguf
+*.gguf.part*
+*.hsaco
+*.exe
+*.o
+*.ll
+*.tmp
+models/
+build/
+kv-cache/
+logs/
+__pycache__/
+*.pyc
+.venv/
+rdna4-amd-infer-src/

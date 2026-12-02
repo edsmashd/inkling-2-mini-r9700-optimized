@@ -1,0 +1,26 @@
+{
+  "nib_r43_th055": {
+    "thresh": "0.55",
+    "vram_gib": 22.7197,
+    "temps": {
+      "0.6": {
+        "dsh_med": 104.34,
+        "code_med": 119.71,
+        "prose_med": 99.87,
+        "peak": 150.57,
+        "ok_all": true
+      },
+      "0.0": {
+        "dsh_med": 108.03,
+        "code_med": 134.37,
+        "prose_med": 105.05,
+        "peak": 162.83,
+        "ok_all": true
+      }
+    }
+  },
+  "ours_q4_glob_kv": {
+    "error": "timeout",
+    "log_tail": "ie-serve: every step drafts with DSpark\ndspark: 3 layers, block 8, rank 256, window 1024, target layers 5 23 41 48 (204.53 MB)\nie-serve: default sampling: thinking temp 1, top_p 1, top_k 50; no thinking temp 0.7, top_p 0.8, top_k 20\nplan: 2270 buffers over 2226 ops, arena 286806016 bytes (sum of sizes 23761866752), ie_plan_check: ok\ngpu: loaded ./rdna4-bin/ie_inkling_kernels.hsaco (mask 0xfe7dfc0369c3ffff) mask2 0x20001c7f103d36b mask3 0x1c5e4a85400b\ngpu: inkling2 global-only KV cache Q4_0 (rot=0, 576 B/pos/layer vs 2048 B f16; SWA stays f16)\nie: IE_INK_GLOB_KV requires IE_KV_GROW!=0\n"
+  }
+}

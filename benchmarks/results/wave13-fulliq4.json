@@ -1,0 +1,62 @@
+[
+  {
+    "name": "W13_base_D5_FS",
+    "med": 131.09,
+    "code": 144.16,
+    "prose": 128.15,
+    "peak": 157.89,
+    "mtp": 2.15,
+    "step_ms": 16.72,
+    "ok": true
+  },
+  {
+    "name": "W13_q8all_D5_FS",
+    "med": 137.82,
+    "code": 138.9,
+    "prose": 135.33,
+    "peak": 152.72,
+    "mtp": 2.3,
+    "step_ms": 16.69,
+    "ok": true
+  },
+  {
+    "name": "W13_q8all_adapD2_D7",
+    "med": 121.29,
+    "code": 137.56,
+    "prose": 117.6,
+    "peak": 152.93,
+    "mtp": 2.09,
+    "step_ms": 17.38,
+    "ok": true
+  },
+  {
+    "name": "W13_q8all_dvc130_d185",
+    "med": 127.66,
+    "code": 148.69,
+    "prose": 124.23,
+    "peak": 181.37,
+    "mtp": 2.12,
+    "step_ms": 16.94,
+    "ok": true
+  },
+  {
+    "name": "W13_q8all_ts85",
+    "med": 136.23,
+    "code": 140.58,
+    "prose": 124.65,
+    "peak": 152.44,
+    "mtp": 2.21,
+    "step_ms": 16.63,
+    "ok": true
+  },
+  {
+    "name": "W13_q8all_D5_FS_ctrl2",
+    "med": 144.94,
+    "code": 148.22,
+    "prose": 127.75,
+    "peak": 161.22,
+    "mtp": 2.42,
+    "step_ms": 16.64,
+    "ok": true
+  }
+]
