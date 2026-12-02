@@ -1,0 +1,16 @@
+[
+  {
+    "model": "inkling-2-mini-uncensored",
+    "temp": 0.6,
+    "dsh_median_tps": 147.88,
+    "srv_median_tps": 146.55,
+    "parity_pct": 100.9,
+    "dsh_code_median_tps": 162.04,
+    "dsh_prose_median_tps": 135.63,
+    "dsh_peak_tps": 166.43,
+    "code_edit_dsh_tps": 141.01,
+    "vram_used_gib": 22.53,
+    "vram_free_gib": 9.33,
+    "ok": true
+  }
+]

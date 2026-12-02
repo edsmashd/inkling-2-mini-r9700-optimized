@@ -1,0 +1,222 @@
+[
+  {
+    "name": "w7c_aligned_mxfp4",
+    "model": "Inkling-2-Mini-Aligned-MXFP4_MOE.gguf",
+    "median_tps": 74.25,
+    "code_med": 87.99,
+    "prose_med": 69.65,
+    "peak_tps": 95.29,
+    "ms_per_step": 37.44,
+    "mean_len": 2.81,
+    "accept_med": 0.264,
+    "vram_gib": 19.51,
+    "boot_s": 43.0,
+    "ok": true,
+    "samples": [
+      95.29,
+      75.02,
+      87.99,
+      69.13,
+      69.65,
+      73.47
+    ]
+  },
+  {
+    "name": "w7c_aligned_iq4xs",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 86.56,
+    "code_med": 101.24,
+    "prose_med": 79.88,
+    "peak_tps": 104.5,
+    "ms_per_step": 36.38,
+    "mean_len": 3.17,
+    "accept_med": 0.32,
+    "vram_gib": 19.79,
+    "boot_s": 52.0,
+    "ok": true,
+    "samples": [
+      104.5,
+      80.51,
+      101.24,
+      92.62,
+      69.27,
+      79.88
+    ]
+  },
+  {
+    "name": "w7c_aligned_q4_0",
+    "model": "Inkling-2-Mini-Aligned-Q4_0.gguf",
+    "median_tps": 84.92,
+    "code_med": 109.13,
+    "prose_med": 70.49,
+    "peak_tps": 110.77,
+    "ms_per_step": 37.06,
+    "mean_len": 3.15,
+    "accept_med": 0.312,
+    "vram_gib": 19.93,
+    "boot_s": 44.1,
+    "ok": true,
+    "samples": [
+      110.77,
+      84.21,
+      109.13,
+      67.06,
+      85.64,
+      70.49
+    ]
+  },
+  {
+    "name": "w7c_aligned_iq3m",
+    "model": "Inkling-2-Mini-Aligned-IQ3_M.gguf",
+    "median_tps": 73.81,
+    "code_med": 85.43,
+    "prose_med": 69.4,
+    "peak_tps": 104.31,
+    "ms_per_step": 38.21,
+    "mean_len": 2.83,
+    "accept_med": 0.265,
+    "vram_gib": 18.14,
+    "boot_s": 38.9,
+    "ok": true,
+    "samples": [
+      104.31,
+      77.06,
+      85.43,
+      70.57,
+      69.4,
+      68.54
+    ]
+  },
+  {
+    "name": "w7c_aligned_q4km",
+    "model": "Inkling-2-Mini-Aligned-Q4_K_M.gguf",
+    "median_tps": 69.09,
+    "code_med": 86.15,
+    "prose_med": 62.07,
+    "peak_tps": 115.28,
+    "ms_per_step": 39.82,
+    "mean_len": 2.75,
+    "accept_med": 0.251,
+    "vram_gib": 22.31,
+    "boot_s": 51.1,
+    "ok": true,
+    "samples": [
+      115.28,
+      70.59,
+      86.15,
+      61.54,
+      62.07,
+      67.6
+    ]
+  },
+  {
+    "name": "w7c_unc_rdna4_q4",
+    "model": "Inkling-2-Mini-Uncensored-RDNA4-Q4.gguf",
+    "median_tps": 62.46,
+    "code_med": 70.79,
+    "prose_med": 53.04,
+    "peak_tps": 99.52,
+    "ms_per_step": 45.04,
+    "mean_len": 2.75,
+    "accept_med": 0.254,
+    "vram_gib": 20.8,
+    "boot_s": 47.1,
+    "ok": true,
+    "samples": [
+      99.52,
+      70.79,
+      65.52,
+      53.04,
+      53.04,
+      59.4
+    ]
+  },
+  {
+    "name": "w7c_unc_orig_adq4k",
+    "model": "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+    "median_tps": 62.75,
+    "code_med": 69.35,
+    "prose_med": 56.19,
+    "peak_tps": 107.72,
+    "ms_per_step": 45.62,
+    "mean_len": 2.86,
+    "accept_med": 0.271,
+    "vram_gib": 21.21,
+    "boot_s": 51.0,
+    "ok": true,
+    "samples": [
+      107.72,
+      69.35,
+      67.94,
+      48.49,
+      56.19,
+      57.57
+    ]
+  },
+  {
+    "name": "w7c_aligned_iq4xs_f16_c2048",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 69.72,
+    "code_med": 77.11,
+    "prose_med": 69.67,
+    "peak_tps": 80.38,
+    "ms_per_step": 42.48,
+    "mean_len": 2.94,
+    "accept_med": 0.282,
+    "vram_gib": 20.76,
+    "boot_s": 46.2,
+    "ok": true,
+    "samples": [
+      80.38,
+      54.5,
+      77.11,
+      69.77,
+      67.72,
+      69.67
+    ]
+  },
+  {
+    "name": "w7c_aligned_iq4xs_q8_c0",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 77.86,
+    "code_med": 81.4,
+    "prose_med": 61.97,
+    "peak_tps": 86.57,
+    "ms_per_step": 45.08,
+    "mean_len": 3.17,
+    "accept_med": 0.32,
+    "vram_gib": 19.79,
+    "boot_s": 47.9,
+    "ok": true,
+    "samples": [
+      81.4,
+      74.32,
+      82.3,
+      86.57,
+      55.05,
+      61.97
+    ]
+  },
+  {
+    "name": "w7c_aligned_iq4xs_f16_c512",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 65.38,
+    "code_med": 64.31,
+    "prose_med": 66.45,
+    "peak_tps": 101.06,
+    "ms_per_step": 40.97,
+    "mean_len": 2.7,
+    "accept_med": 0.247,
+    "vram_gib": 20.76,
+    "boot_s": 40.0,
+    "ok": true,
+    "samples": [
+      101.06,
+      64.26,
+      64.31,
+      73.42,
+      63.48,
+      66.45
+    ]
+  }
+]

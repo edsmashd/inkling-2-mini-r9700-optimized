@@ -1,0 +1,178 @@
+[
+  {
+    "name": "w7d_iq4xs_c1024",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 73.17,
+    "code_med": 81.5,
+    "prose_med": 63.43,
+    "peak_tps": 102.26,
+    "ms_per_step": 39.55,
+    "mean_len": 2.88,
+    "accept_med": 0.273,
+    "vram_gib": 19.79,
+    "boot_s": 47.7,
+    "ok": true,
+    "samples": [
+      102.26,
+      70.97,
+      81.5,
+      62.92,
+      63.43,
+      75.38
+    ]
+  },
+  {
+    "name": "w7d_iq4xs_c1536",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 77.09,
+    "code_med": 88.36,
+    "prose_med": 73.2,
+    "peak_tps": 99.21,
+    "ms_per_step": 40.69,
+    "mean_len": 3.17,
+    "accept_med": 0.32,
+    "vram_gib": 19.79,
+    "boot_s": 42.0,
+    "ok": true,
+    "samples": [
+      99.21,
+      74.72,
+      88.36,
+      79.45,
+      59.61,
+      73.2
+    ]
+  },
+  {
+    "name": "w7d_iq4xs_c2048",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 69.48,
+    "code_med": 68.86,
+    "prose_med": 70.1,
+    "peak_tps": 90.05,
+    "ms_per_step": 40.15,
+    "mean_len": 2.8,
+    "accept_med": 0.261,
+    "vram_gib": 19.79,
+    "boot_s": 43.6,
+    "ok": true,
+    "samples": [
+      90.05,
+      68.86,
+      67.91,
+      74.06,
+      64.75,
+      70.1
+    ]
+  },
+  {
+    "name": "w7d_iq4xs_c3072",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 64.19,
+    "code_med": 78.16,
+    "prose_med": 63.54,
+    "peak_tps": 81.3,
+    "ms_per_step": 41.59,
+    "mean_len": 2.63,
+    "accept_med": 0.239,
+    "vram_gib": 19.79,
+    "boot_s": 41.5,
+    "ok": true,
+    "samples": [
+      81.3,
+      58.54,
+      78.16,
+      59.77,
+      64.84,
+      63.54
+    ]
+  },
+  {
+    "name": "w7d_iq4xs_c4096",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS.gguf",
+    "median_tps": 60.58,
+    "code_med": 59.8,
+    "prose_med": 61.36,
+    "peak_tps": 68.81,
+    "ms_per_step": 49.5,
+    "mean_len": 2.96,
+    "accept_med": 0.284,
+    "vram_gib": 19.79,
+    "boot_s": 49.1,
+    "ok": true,
+    "samples": [
+      67.28,
+      54.62,
+      59.8,
+      53.59,
+      61.36,
+      68.81
+    ]
+  },
+  {
+    "name": "w7d_iq4xs_outq4k_c1024",
+    "model": "Inkling-2-Mini-Aligned-IQ4_XS-OutQ4K.gguf",
+    "median_tps": 76.07,
+    "code_med": 82.24,
+    "prose_med": 72.24,
+    "peak_tps": 101.7,
+    "ms_per_step": 37.99,
+    "mean_len": 2.87,
+    "accept_med": 0.273,
+    "vram_gib": 19.68,
+    "boot_s": 52.9,
+    "ok": true,
+    "samples": [
+      101.7,
+      68.81,
+      82.24,
+      72.24,
+      63.41,
+      79.9
+    ]
+  },
+  {
+    "name": "w7d_unc_q8kv_c1024",
+    "model": "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+    "median_tps": 70.97,
+    "code_med": 78.66,
+    "prose_med": 61.28,
+    "peak_tps": 112.3,
+    "ms_per_step": 42.4,
+    "mean_len": 3.0,
+    "accept_med": 0.29,
+    "vram_gib": 21.21,
+    "boot_s": 49.4,
+    "ok": true,
+    "samples": [
+      112.3,
+      75.54,
+      78.66,
+      48.95,
+      66.4,
+      61.28
+    ]
+  },
+  {
+    "name": "w7d_unc_f16kv_c1024",
+    "model": "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+    "median_tps": 65.89,
+    "code_med": 76.2,
+    "prose_med": 64.51,
+    "peak_tps": 117.48,
+    "ms_per_step": 41.91,
+    "mean_len": 2.79,
+    "accept_med": 0.258,
+    "vram_gib": 22.18,
+    "boot_s": 44.7,
+    "ok": true,
+    "samples": [
+      117.48,
+      65.56,
+      76.2,
+      56.92,
+      66.22,
+      64.51
+    ]
+  }
+]

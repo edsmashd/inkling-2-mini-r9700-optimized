@@ -1,0 +1,62 @@
+[
+  {
+    "name": "IQ3_3.81bpw_D5_p55_fs",
+    "med": 136.81,
+    "code": 163.7,
+    "prose": 133.81,
+    "peak": 167.97,
+    "mtp": 2.17,
+    "step_ms": 15.95,
+    "ok": true
+  },
+  {
+    "name": "CoreIQ4_4.26bpw_D5_p55_fs",
+    "med": 130.1,
+    "code": 142.66,
+    "prose": 125.66,
+    "peak": 156.16,
+    "mtp": 2.18,
+    "step_ms": 16.9,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_4.71bpw_D5_p55_fs",
+    "med": 126.23,
+    "code": 135.35,
+    "prose": 117.08,
+    "peak": 156.89,
+    "mtp": 2.16,
+    "step_ms": 17.28,
+    "ok": true
+  },
+  {
+    "name": "CoreIQ4_4.26bpw_D4_p45",
+    "med": 127.23,
+    "code": 150.97,
+    "prose": 120.39,
+    "peak": 172.62,
+    "mtp": 2.23,
+    "step_ms": 17.6,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_4.71bpw_D4_p45",
+    "med": 129.43,
+    "code": 148.23,
+    "prose": 125.83,
+    "peak": 152.83,
+    "mtp": 2.3,
+    "step_ms": 18.05,
+    "ok": true
+  },
+  {
+    "name": "IQ3_3.81bpw_ctrl2",
+    "med": 138.55,
+    "code": 146.48,
+    "prose": 135.35,
+    "peak": 166.09,
+    "mtp": 2.21,
+    "step_ms": 15.86,
+    "ok": true
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "ctrl1_D7_p45",
+    "med": 133.91,
+    "code": 146.58,
+    "prose": 121.25,
+    "peak": 194.84,
+    "mtp": 2.33,
+    "step_ms": 17.43,
+    "ok": true
+  },
+  {
+    "name": "D5_p60",
+    "med": 133.98,
+    "code": 142.45,
+    "prose": 132.24,
+    "peak": 155.46,
+    "mtp": 2.2,
+    "step_ms": 16.6,
+    "ok": true
+  },
+  {
+    "name": "D5_p50",
+    "med": 137.2,
+    "code": 147.92,
+    "prose": 123.93,
+    "peak": 155.6,
+    "mtp": 2.29,
+    "step_ms": 16.67,
+    "ok": true
+  },
+  {
+    "name": "D4_p60",
+    "med": 140.39,
+    "code": 150.91,
+    "prose": 134.27,
+    "peak": 165.88,
+    "mtp": 2.24,
+    "step_ms": 16.1,
+    "ok": true
+  },
+  {
+    "name": "D4_p45",
+    "med": 145.84,
+    "code": 152.71,
+    "prose": 139.71,
+    "peak": 175.43,
+    "mtp": 2.33,
+    "step_ms": 15.94,
+    "ok": true
+  },
+  {
+    "name": "D3_p50",
+    "med": 135.13,
+    "code": 158.44,
+    "prose": 121.12,
+    "peak": 158.45,
+    "mtp": 2.16,
+    "step_ms": 16.18,
+    "ok": true
+  },
+  {
+    "name": "D6_p55",
+    "med": 126.95,
+    "code": 139.44,
+    "prose": 124.14,
+    "peak": 190.48,
+    "mtp": 2.17,
+    "step_ms": 17.32,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_tscale055",
+    "med": 135.0,
+    "code": 153.72,
+    "prose": 126.72,
+    "peak": 162.08,
+    "mtp": 2.24,
+    "step_ms": 17.1,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_tscale040",
+    "med": 131.07,
+    "code": 133.81,
+    "prose": 128.23,
+    "peak": 139.29,
+    "mtp": 2.21,
+    "step_ms": 17.22,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_flute_ver",
+    "med": 138.43,
+    "code": 151.64,
+    "prose": 122.96,
+    "peak": 164.96,
+    "mtp": 2.25,
+    "step_ms": 16.43,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_q4k_repack",
+    "med": 135.7,
+    "code": 151.39,
+    "prose": 128.47,
+    "peak": 161.5,
+    "mtp": 2.33,
+    "step_ms": 17.3,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_forespark",
+    "med": 145.62,
+    "code": 164.03,
+    "prose": 132.71,
+    "peak": 167.92,
+    "mtp": 2.25,
+    "step_ms": 15.74,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_overlap",
+    "med": 130.18,
+    "code": 135.36,
+    "prose": 121.32,
+    "peak": 162.3,
+    "mtp": 2.19,
+    "step_ms": 17.03,
+    "ok": true
+  },
+  {
+    "name": "D5_p60_slab256",
+    "med": 133.48,
+    "code": 155.03,
+    "prose": 132.92,
+    "peak": 170.28,
+    "mtp": 2.19,
+    "step_ms": 16.81,
+    "ok": true
+  },
+  {
+    "name": "ctrl2_D7_p45",
+    "med": 133.97,
+    "code": 137.07,
+    "prose": 129.21,
+    "peak": 169.91,
+    "mtp": 2.34,
+    "step_ms": 17.78,
+    "ok": true
+  }
+]

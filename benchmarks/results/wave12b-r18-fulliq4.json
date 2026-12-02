@@ -1,0 +1,72 @@
+[
+  {
+    "name": "FullIQ4_R18_D4_p45",
+    "med": 132.04,
+    "code": 154.37,
+    "prose": 122.34,
+    "peak": 164.96,
+    "mtp": 2.25,
+    "step_ms": 17.39,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_R18_D5_FS_dvc195",
+    "med": 129.38,
+    "code": 159.41,
+    "prose": 128.5,
+    "peak": 170.55,
+    "mtp": 2.12,
+    "step_ms": 16.47,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_R18_D5_FS_dvc160_s9",
+    "med": 137.49,
+    "code": 165.91,
+    "prose": 132.01,
+    "peak": 183.76,
+    "mtp": 2.3,
+    "step_ms": 16.69,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_R18_D5_FS_ov3_s9",
+    "med": 131.01,
+    "code": 156.08,
+    "prose": 125.25,
+    "peak": 160.56,
+    "mtp": 2.2,
+    "step_ms": 16.99,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_R18_D5_tree1",
+    "med": 127.42,
+    "code": 141.79,
+    "prose": 119.1,
+    "peak": 150.71,
+    "mtp": 2.29,
+    "step_ms": 18.03,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_R18_D5_tree3",
+    "med": 132.57,
+    "code": 152.67,
+    "prose": 119.83,
+    "peak": 167.15,
+    "mtp": 2.4,
+    "step_ms": 18.04,
+    "ok": true
+  },
+  {
+    "name": "FullIQ4_R18_D4_p45_ctrl2",
+    "med": 138.18,
+    "code": 156.92,
+    "prose": 126.84,
+    "peak": 168.06,
+    "mtp": 2.37,
+    "step_ms": 17.27,
+    "ok": true
+  }
+]
