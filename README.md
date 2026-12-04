@@ -1,6 +1,6 @@
 # Inkling 2 Mini on AMD Radeon AI PRO R9700 (Wave 14B)
 
-A single AMD Radeon AI PRO R9700 in an external USB4 enclosure, sitting on an i5-1340P mini-PC, now runs Thinking Machines' 26B Inkling 2 Mini at **147.88 tok/s median** (**162.04 tok/s on code**, **135.63 tok/s on prose**) with full 256K context in **22.53 GiB VRAM**.
+A single AMD Radeon AI PRO R9700 in an external USB4 enclosure, attached to a USB4 host, now runs Thinking Machines' 26B Inkling 2 Mini at **147.88 tok/s median** (**162.04 tok/s on code**, **135.63 tok/s on prose**) with full 256K context in **22.53 GiB VRAM**.
 
 Switch global KV layers to uncompressed FP16, and you get **140.91 tok/s median** on Uncensored (**133.72 tok/s** on Aligned, **172.16 tok/s** peak, **199.9 tok/s** on code edits, and **224.6 tok/s** on tool calls) at **15.92 to 16.54 ms/step**. Against the card's measured `571.76 GB/s` physical VRAM copy speed, the `15.5 ms` theoretical floor leaves almost nothing on the floor; this sits right at **94 to 97% of silicon bandwidth**.
 
@@ -103,7 +103,7 @@ Still, `~71 tok/s` solo was less than half of what `571.76 GB/s` memory bandwidt
 
 ### Waves 6–8: Calibration, Parity Timing, and Quantization Discipline (`71 -> 87 tok/s`)
 
-To get an honest yardstick, we reverse-engineered the exact SSE timing formula used by our desktop client into `validate_dsh_speed.py` so every subsequent run measured real client-visible tokens per second. Then we generated an R9700 synthetic calibration corpus (`calibration/imatrix-calib.txt`) and `inkling2-imatrix.gguf` (`86.55 MiB`, 24 chunks x 512 tokens), lifting `IQ4_XS` on ROCm up to **`86.56 tok/s`** (`101.24 tok/s` code) and passing a `207,029`-token needle check. Even so, ~`85 tok/s` on `llama.cpp` remained launch-bound across those 48 looped passes.
+To get an honest yardstick, we reverse-engineered the SSE timing formula a local desktop client uses into `validate_dsh_speed.py` so every subsequent run measured real client-visible tokens per second. Then we generated an R9700 synthetic calibration corpus (`calibration/imatrix-calib.txt`) and `inkling2-imatrix.gguf` (`86.55 MiB`, 24 chunks x 512 tokens), lifting `IQ4_XS` on ROCm up to **`86.56 tok/s`** (`101.24 tok/s` code) and passing a `207,029`-token needle check. Even so, ~`85 tok/s` on `llama.cpp` remained launch-bound across those 48 looped passes.
 
 ### Waves 9–11: Bare-Metal RDNA4 Port (`87 -> 126 tok/s`)
 

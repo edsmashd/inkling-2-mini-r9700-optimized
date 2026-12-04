@@ -11,7 +11,7 @@
     "run_name": "w5_03_unc_adq4k_hip_dflash2_q8_n5_128k",
     "timestamp_utc": "2026-11-26T15:25:32+00:00",
     "gpu_role": "inference-generator",
-    "pci_bus_id": "0000:47:00.0",
+    "pci_bus_id": "<pci-bus-id>",
     "variant": "uncensored",
     "backend": "rocm",
     "context": 131072,

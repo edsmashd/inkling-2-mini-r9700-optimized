@@ -37,7 +37,7 @@ Quantized Apache 2.0 GGUF artifacts built for **AMD Radeon AI PRO R9700 (RDNA4 `
 
 ## Verified End-to-End Speed on AMD R9700 (`gfx1201`)
 
-Measured through the desktop client SSE clock (`temp=0.6`, 6-prompt code + prose panel + code-edit + 8-agent swarm):
+Measured through a local desktop client's SSE clock (`temp=0.6`, 6-prompt code + prose panel + code-edit + 8-agent swarm):
 
 - **Compact 256K (`q4rot` global KV + `F16` SWA, `22.53 GiB` VRAM):** **`147.88 tok/s` median** (`162.04 tok/s` code, `135.63 tok/s` prose, `166.43 tok/s` peak)
 - **Lossless 256K (`F16` KV everywhere, `28.17 GiB` VRAM):** **`140.91 tok/s` median** Uncensored / **`133.72 tok/s`** Aligned (`172.16 tok/s` peak, `199.9 tok/s` code edits, `224.6 tok/s` tool calls, `15.92–16.54 ms/step` = `94–97%` of `571.76 GB/s` bandwidth ceiling)
