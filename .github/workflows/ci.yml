@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches-ignore:
+      - "archive/**"
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bytecode compile check
+        run: python -m compileall -q -x '(^|[\\/])\.git([\\/]|$)' .
+      - name: Validate tracked JSON files
+        run: |
+          python -c "import json, subprocess; files = [f for f in subprocess.check_output(['git', 'ls-files'], text=True).splitlines() if f.endswith('.json')]; assert files, 'No JSON files found'; [json.load(open(f, encoding='utf-8')) for f in files]; print(f'Validated {len(files)} JSON files')"
