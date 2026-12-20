@@ -6,7 +6,7 @@ Switch global KV layers to uncompressed FP16, and you get **140.91 tok/s median*
 
 Most people write off AMD cards on Windows as second-class hardware for local inference. They are wrong. The silicon was never the bottleneck; the software stack was leaving more than half the card idle.
 
-Everything I needed to build it is in this repository (one-click model download, full source patch, custom `gfx1201` RDNA4 kernels, quantization recipe, calibration file, supervisory router, and raw benchmark logs). Code and recipes are MIT; the quantized GGUF weights remain Apache 2.0 matching Thinking Machines' release.
+Everything I needed to build it is in this repository (one-click model download, full source patch, custom `gfx1201` RDNA4 kernels, quantization recipe, calibration file, supervisory router, and raw benchmark logs). Code and recipes are MITNC-1.0 (MIT + NO CLAUDE); the quantized GGUF weights remain Apache 2.0 matching Thinking Machines' release.
 
 ---
 
@@ -25,7 +25,7 @@ git clone https://github.com/edsmashd/inkling-2-mini-r9700-optimized.git
 cd inkling-2-mini-r9700-optimized
 
 # 1. Downloads Full IQ4_NL + DSpark Q4_K (HF first, auto-falls back to GitHub Releases + SHA-256 check)
-# 2. Clones SaloQT/rdna4-amd-infer @ 0a45dc7, applies our Wave 14B patch + MIT kernels, compiles ie-serve.exe
+# 2. Clones SaloQT/rdna4-amd-infer @ 0a45dc7, applies our Wave 14B patch + MITNC-1.0 kernels, compiles ie-serve.exe
 # 3. Launches the OpenAI-compatible router at http://127.0.0.1:18173/v1
 powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
 ```
@@ -146,9 +146,9 @@ During final validation we also ported and benchmarked `Chromadera/nib` head-to-
 
 See [SPEC.md](SPEC.md) for hardware calculations, kernel register/LDS tables, patched file inventory, and quantization layout, and [NOTICE.md](NOTICE.md) for strict license separation:
 
-- **`LICENSE` (MIT):** `kernels/` (`1,233` lines of RDNA4 `gfx1201` kernels), `patches/rdna4-amd-infer-wave14b.patch` (`+285 / -61` lines across `hip.c`, `model.c`, `gen.c`, `serve.c`, and `.inc` files), `router/serve_inkling_router.py`, `scripts/`, `calibration/`, `configs/`, `benchmarks/`.
+- **`LICENSE` (MITNC-1.0):** `kernels/` (`1,233` lines of RDNA4 `gfx1201` kernels), `patches/rdna4-amd-infer-wave14b.patch` (`+285 / -61` lines across `hip.c`, `model.c`, `gen.c`, `serve.c`, and `.inc` files), `router/serve_inkling_router.py`, `scripts/`, `calibration/`, `configs/`, `benchmarks/`.
 - **`LICENSE-APACHE-2.0` (Apache 2.0):** `Inkling-2-Mini-Aligned-IQ4_NL-fast.gguf`, `Inkling-2-Mini-Uncensored-IQ4_NL-fast.gguf`, `Inkling-2-Mini-DSpark-Q4_K.gguf`, `inkling2-imatrix.gguf` (hosted in GitHub Releases and on [Hugging Face](https://huggingface.co/Smashdowne/Inkling-2-Mini-R9700-IQ4_NL)).
-- **Clean Upstream Handling:** Upstream `SaloQT/rdna4-amd-infer` (`hanw/amd.c`) currently declares no open-source `LICENSE` file, so zero upstream source files or compiled upstream binaries are mirrored here. Instead, `scripts/build-windows-rocm10.ps1` and `scripts/build-linux-rocm.sh` pull upstream cleanly from GitHub at pinned commit `0a45dc7`, apply our MIT patch and MIT kernels, and compile locally.
+- **Clean Upstream Handling:** Upstream `SaloQT/rdna4-amd-infer` (`hanw/amd.c`) currently declares no open-source `LICENSE` file, so zero upstream source files or compiled upstream binaries are mirrored here. Instead, `scripts/build-windows-rocm10.ps1` and `scripts/build-linux-rocm.sh` pull upstream cleanly from GitHub at pinned commit `0a45dc7`, apply our MITNC-1.0 patch and MITNC-1.0 kernels, and compile locally.
 
 ---
 

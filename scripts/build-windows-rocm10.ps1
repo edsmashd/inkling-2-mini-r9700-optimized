@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-One-click Windows ROCm 10 build script for SaloQT/rdna4-amd-infer + Wave 14B patches & MIT kernels.
+One-click Windows ROCm 10 build script for SaloQT/rdna4-amd-infer + Wave 14B patches & MITNC-1.0 kernels.
 Clones upstream cleanly at commit 0a45dc7, applies our patch + custom RDNA4 kernels,
 enforces LF on shortlist files (avoiding SHA-256 mismatch), and compiles ie-serve.exe + .hsaco.
 #>
@@ -57,7 +57,7 @@ if (-not (Test-Path (Join-Path $UpstreamDir ".git"))) {
 & git -C $UpstreamDir reset --hard 0a45dc7
 & git -C $UpstreamDir clean -fd
 
-Write-Host "[2/5] Applying MIT Wave 14B patch + copying custom gfx1201 kernels..."
+Write-Host "[2/5] Applying MITNC-1.0 Wave 14B patch + copying custom gfx1201 kernels..."
 & git -C $UpstreamDir apply --whitespace=nowarn (Join-Path $RepoRoot "patches\rdna4-amd-infer-wave14b.patch")
 Copy-Item -Force (Join-Path $RepoRoot "kernels\ie_inkling_r18_iq4nl_situ.inc") "$UpstreamDir\engine\kernels\"
 Copy-Item -Force (Join-Path $RepoRoot "kernels\ie_inkling_r18_tree_zero_unfuse.inc") "$UpstreamDir\engine\kernels\"

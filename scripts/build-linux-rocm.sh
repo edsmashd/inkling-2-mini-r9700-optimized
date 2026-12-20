@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# One-click Linux ROCm build script for SaloQT/rdna4-amd-infer + Wave 14B patches & MIT kernels.
+# One-click Linux ROCm build script for SaloQT/rdna4-amd-infer + Wave 14B patches & MITNC-1.0 kernels.
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO_ROOT=$(cd "$SCRIPT_DIR/.." && pwd)
@@ -17,7 +17,7 @@ git -C "$UPSTREAM_DIR" fetch origin || true
 git -C "$UPSTREAM_DIR" reset --hard 0a45dc7
 git -C "$UPSTREAM_DIR" clean -fd
 
-echo "[2/5] Applying Wave 14B patch + copying MIT RDNA4 kernels..."
+echo "[2/5] Applying Wave 14B patch + copying MITNC-1.0 RDNA4 kernels..."
 git -C "$UPSTREAM_DIR" apply --whitespace=nowarn "$REPO_ROOT/patches/rdna4-amd-infer-wave14b.patch"
 cp -f "$REPO_ROOT/kernels/ie_inkling_r18_iq4nl_situ.inc" "$UPSTREAM_DIR/engine/kernels/"
 cp -f "$REPO_ROOT/kernels/ie_inkling_r18_tree_zero_unfuse.inc" "$UPSTREAM_DIR/engine/kernels/"

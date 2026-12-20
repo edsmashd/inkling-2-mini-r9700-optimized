@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Edward Ashdown
 """Portable Multi-Agent Supervisory OpenAI Router for Inkling 2 Mini on RDNA4 (gfx1201).
 

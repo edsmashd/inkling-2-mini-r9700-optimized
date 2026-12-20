@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Edward Ashdown
 """Concurrent multi-agent swarm stress test against live OpenAI router (127.0.0.1:18173)."""
 from __future__ import annotations
