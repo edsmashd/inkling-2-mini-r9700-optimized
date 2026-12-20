@@ -20,7 +20,7 @@ library_name: gguf
 
 Quantized Apache 2.0 GGUF artifacts built for **AMD Radeon AI PRO R9700 (RDNA4 `gfx1201`, 32 GiB)** using our custom RDNA4 kernels, Windows ROCm 10 / Linux ROCm build recipe, and supervisory multi-agent router:
 
-**Full Recipe, Kernels & One-Click Scripts (MIT):** [`https://github.com/edsmashd/inkling-2-mini-r9700-optimized`](https://github.com/edsmashd/inkling-2-mini-r9700-optimized)
+**Full Recipe, Kernels & One-Click Scripts (MITNC-1.0):** [`https://github.com/edsmashd/inkling-2-mini-r9700-optimized`](https://github.com/edsmashd/inkling-2-mini-r9700-optimized)
 
 ---
 

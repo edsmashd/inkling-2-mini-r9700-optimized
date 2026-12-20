@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Edward Ashdown
 """Validate true client-perceived decode tok/s vs server-reported tok/s against an OpenAI-compatible router.
 

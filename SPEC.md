@@ -30,7 +30,7 @@
 
 ---
 
-## 3. Custom RDNA4 `gfx1201` Kernel Inventory (MIT)
+## 3. Custom RDNA4 `gfx1201` Kernel Inventory (MITNC-1.0)
 
 Verified via `llvm-readelf --notes` at **`0/0` VGPR/SGPR spills** and **`priv = 0`**:
 
